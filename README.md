@@ -5,7 +5,7 @@
 [![GitHub Streak](https://streak-stats.demolab.com/?user=theuash)](https://git.io/streak-stats)
 
 <a href="https://virtual.net.in">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=Co-founder+%26+CTO+%40+Virtual;Frontend+developer+%7C+Karnataka%2C+India;Idea+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Optimize+%E2%86%92+Ship;Open+to+frontend+internships" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=Co-founder+%26+CTO+%40+Virtual;Developer+%7C+Bangaluru%2C+Karnataka%2C+India;Idea+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Optimize+%E2%86%92+Ship;Open+to+frontend+internships" alt="typing intro" />
 </a>
 
 </div>
