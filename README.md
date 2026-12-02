@@ -83,7 +83,7 @@ Production-grade frontend
 ## `stage 07 · deploy`
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-30363d?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ujwal-mangli-98a941221)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-30363d?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/theuash)
 [![Website](https://img.shields.io/badge/virtual.net.in-Visit-30363d?style=for-the-badge&logo=safari&logoColor=white)](https://virtual.net.in)
 
 **Build. Optimize. Ship.** 
