@@ -49,7 +49,7 @@ Inspired by Apple's clarity, I focus on:
 
 **Highlights**
 -  Apple-inspired UI and page structure
-- ⚡ Optimized server API calls
+-  Optimized server API calls
 - [Add 1-2 more real features]
 
  **Live:** [virtual.net.in](https://virtual.net.in) ·
