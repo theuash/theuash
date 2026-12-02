@@ -1,11 +1,96 @@
+<div align="center">
 
-- 🔭 I’m currently working on ... VIRTUAL
-- 🌱 I’m currently learning ... Redis and Javascript
+<img src="https://capsule-render.vercel.app/api?type=soft&height=120&color=0:30363d,100:6e7681&text=Ujwal&fontColor=ffffff&fontSize=38&fontAlignY=55" alt="Ujwal Mangli" />
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=theuash)](https://git.io/streak-stats)
 
-[![Ujwal's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=theuash&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+<a href="https://virtual.net.in">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=Co-founder+%26+CTO+%40+Virtual;Frontend+developer+%7C+Karnataka%2C+India;Idea+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Optimize+%E2%86%92+Ship;Open+to+frontend+internships" alt="typing intro" />
+</a>
 
-[![Top Langs](https://vercel.app)](https://github.com/anuraghazra/github-readme-stats)
+</div>
+
+```bash
+$ ujwal --status
+> role      : Co-founder & CTO @ Virtual
+> focus     : Frontend · UI/UX · Page architecture · API optimization
+> available : Frontend internships
+```
+
+## `pipeline`
+
+```mermaid
+flowchart LR
+    A[ Idea] --> B[ Design] --> C[🛠️Build] --> D[⚡ Optimize] --> E[ Ship]
+```
+
+---
+
+## `stage 01 · idea`
+I'm Ujwal, co-founder and CTO of **[Virtual](https://virtual.net.in)**, a managed creative platform where businesses skip the hiring and get their work done. I design, build and ship the platform myself, and I'm looking for a frontend internship where I can do the same with a team.
+
+## `stage 02 · design`
+Inspired by Apple's clarity, I focus on:
+- Clear visual hierarchy and generous whitespace
+- Consistent typography
+- Page architecture where every section has one purpose
+
+## `stage 03 · build`
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark" alt="stack" />
+
+## `stage 04 · optimize`
+- Reducing and streamlining API calls between frontend and server
+- [Add one result: load time, requests removed, Lighthouse score]
+
+## `stage 05 · ship`
+
+###  Virtual: managed creative platform
+> Submit a brief. Virtual handles the team, the timeline and the delivery.
+
+**Highlights**
+-  Apple-inspired UI and page structure
+- ⚡ Optimized server API calls
+- [Add 1-2 more real features]
+
+ **Live:** [virtual.net.in](https://virtual.net.in) ·
+
+###  Care-Companion
+> [One line: the problem it solves]
+
+[Add 3 feature bullets] ·  [Repo](https://github.com/theuash/Care-Companion)
+
+### ⚡ Hack-Buzz
+> [One line: the problem it solves]
+
+[Add 3 feature bullets] ·  [Repo](https://github.com/theuash/Hack-Buzz)
+
+## `stage 06 · iterate`
+```text
+HTML · CSS · JavaScript        
+        ↓
+React                           learning
+        ↓
+TypeScript                      learning
+        ↓
+Next.js (SSR & SEO)            ⏳next
+        ↓
+Performance & Accessibility    ⏳ next
+        ↓
+Production-grade frontend
+```
+<img src="https://skillicons.dev/icons?i=react,ts,nextjs,redis&theme=dark" alt="learning" />
+
+## `stage 07 · deploy`
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-30363d?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ujwal-mangli-98a941221)
+[![Website](https://img.shields.io/badge/virtual.net.in-Visit-30363d?style=for-the-badge&logo=safari&logoColor=white)](https://virtual.net.in)
+
+**Build. Optimize. Ship.** 
+
+</div>
+
+
+
 
 
