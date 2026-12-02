@@ -21,7 +21,7 @@ $ ujwal --status
 
 ```mermaid
 flowchart LR
-    A[ Idea] --> B[ Design] --> C[🛠️Build] --> D[⚡ Optimize] --> E[ Ship]
+    A[ Idea] --> B[ Design] --> C[Build] --> D[ Optimize] --> E[ Ship]
 ```
 
 ---
@@ -54,12 +54,12 @@ Inspired by Apple's clarity, I focus on:
 
  **Live:** [virtual.net.in](https://virtual.net.in) ·
 
-###  Care-Companion
+### Care-Companion
 > [One line: the problem it solves]
 
 [Add 3 feature bullets] ·  [Repo](https://github.com/theuash/Care-Companion)
 
-### ⚡ Hack-Buzz
+### Hack-Buzz
 > [One line: the problem it solves]
 
 [Add 3 feature bullets] ·  [Repo](https://github.com/theuash/Hack-Buzz)
@@ -72,9 +72,9 @@ React                           learning
         ↓
 TypeScript                      learning
         ↓
-Next.js (SSR & SEO)            ⏳next
+Next.js (SSR & SEO)              next
         ↓
-Performance & Accessibility    ⏳ next
+Performance & Accessibility      next
         ↓
 Production-grade frontend
 ```
