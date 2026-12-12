@@ -10,6 +10,16 @@
 
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=0d1117&color=a7f3d0&line=34d399&point=ecfdf5&area=true&area_color=064e3b&hide_border=false&border_color=1e3a2c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=ffffff&color=166534&line=059669&point=064e3b&area=true&area_color=bbf7d0&hide_border=false&border_color=bbf7d0" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=ffffff&color=166534&line=059669&point=064e3b&area=true&area_color=bbf7d0&hide_border=false&border_color=bbf7d0" alt="Contribution Activity Graph" width="100%" />
+  </picture>
+</div>
+
+
+
 ```bash
 $ ujwal --status
 > role      : Co-founder & CTO @ Virtual
