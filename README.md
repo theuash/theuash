@@ -12,9 +12,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=0d1117&color=a7f3d0&line=34d399&point=ecfdf5&area=true&area_color=064e3b&hide_border=false&border_color=1e3a2c" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=ffffff&color=166534&line=059669&point=064e3b&area=true&area_color=bbf7d0&hide_border=false&border_color=bbf7d0" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pranavsda101064-cmd&bg_color=ffffff&color=166534&line=059669&point=064e3b&area=true&area_color=bbf7d0&hide_border=false&border_color=bbf7d0" alt="Contribution Activity Graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=theuash&background=0D1117&border=1E3A2C&stroke=1B3328&ring=34D399&fire=10B981&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=34D399&sideLabels=A7F3D0&dates=6EE7B7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=theuash&background=FFFFFF&border=BBF7D0&stroke=DCFCE7&ring=10B981&fire=059669&currStreakNum=064E3B&sideNums=064E3B&currStreakLabel=059669&sideLabels=166534&dates=15803D" />
+    <img src="https://streak-stats.demolab.com/?user=theuash&background=FFFFFF&border=BBF7D0&stroke=DCFCE7&ring=10B981&fire=059669&currStreakNum=064E3B&sideNums=064E3B&currStreakLabel=059669&sideLabels=166534&dates=15803D" alt="GitHub Streak" />
   </picture>
 </div>
 
