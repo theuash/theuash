@@ -2,14 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=120&color=0:30363d,100:6e7681&text=Ujwal&fontColor=ffffff&fontSize=38&fontAlignY=55" alt="Ujwal Mangli" />
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=theuash)](https://git.io/streak-stats)
-
-<a href="https://virtual.net.in">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=Co-founder+%26+CTO+%40+Virtual;Developer+%7C+Bangaluru%2C+Karnataka%2C+India;Idea+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Optimize+%E2%86%92+Ship;Open+to+frontend+internships" alt="typing intro" />
-</a>
-
-</div>
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=theuash&background=0D1117&border=1E3A2C&stroke=1B3328&ring=34D399&fire=10B981&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=34D399&sideLabels=A7F3D0&dates=6EE7B7" />
@@ -17,6 +9,28 @@
     <img src="https://streak-stats.demolab.com/?user=theuash&background=FFFFFF&border=BBF7D0&stroke=DCFCE7&ring=10B981&fire=059669&currStreakNum=064E3B&sideNums=064E3B&currStreakLabel=059669&sideLabels=166534&dates=15803D" alt="GitHub Streak" />
   </picture>
 </div>
+
+
+<a href="https://virtual.net.in">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6E7681&center=true&vCenter=true&width=560&lines=Co-founder+%26+CTO+%40+Virtual;Developer+%7C+Bangaluru%2C+Karnataka%2C+India;Idea+%E2%86%92+Design+%E2%86%92+Build+%E2%86%92+Optimize+%E2%86%92+Ship;Open+to+frontend+internships" alt="typing intro" />
+</a>
+
+</div>
+
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=theuash&show_icons=true&bg_color=0d1117&title_color=ecfdf5&text_color=a7f3d0&icon_color=34d399&border_color=1e3a2c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=theuash&show_icons=true&bg_color=ffffff&title_color=064e3b&text_color=166534&icon_color=10b981&border_color=bbf7d0" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=theuash&show_icons=true&bg_color=ffffff&title_color=064e3b&text_color=166534&icon_color=10b981&border_color=bbf7d0" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=theuash&layout=compact&bg_color=0d1117&title_color=ecfdf5&text_color=a7f3d0&border_color=1e3a2c" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=theuash&layout=compact&bg_color=ffffff&title_color=064e3b&text_color=166534&border_color=bbf7d0" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=theuash&layout=compact&bg_color=ffffff&title_color=064e3b&text_color=166534&border_color=bbf7d0" alt="Top Languages" />
+  </picture>
+</div>
+
 
 
 
